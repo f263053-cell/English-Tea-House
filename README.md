@@ -4,11 +4,11 @@ A multi-page static website for **English Tea House**, a cosy English style tea 
 
 ## Group Members
 
-1. [Name 1] - [Roll Number]
-2. [Name 2] - [Roll Number]
-3. [Name 3] - [Roll Number]
+1. Muhammad Abdullah - 26F3053
+2. Ali Nouman - 26F3050
+3. Muhammad - 26F3065
 
-**Section:** [Section]
+**Section:** SE-1B
 
 ## Project Description
 
